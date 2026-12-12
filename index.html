@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>para mariela by elienai 🎄🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="musicToggleBtn" class="music-toggle-btn" type="button" aria-label="Activar o silenciar música navideña">🔊</button>
+
+    <!-- 1. SECCIÓN DEL REGALO LATIENDO -->
+    <section id="inicio" class="hero-section">
+        <canvas id="canvas"></canvas>
+        <p class="hero-tip">Toca el regalo para lanzar confeti y ver un mensaje ✨</p>
+        <a href="#recuerdos" class="scroll-hint">Desliza para abrir tus sorpresas 🎁 ↓</a>
+    </section>
+
+    <!-- 2. SECCIÓN DE LOS CUADROS ANIMADOS -->
+    <section id="recuerdos" class="gallery-section">
+        <h2 class="gallery-title">🎄 Nuestros Momentos Especiales 🎂</h2>
+
+        <div class="cards-grid">
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m1.jpeg" data-note="Momento 1: Un recuerdo muy especial contigo, Mariela 🎄" alt="Recuerdo 1">
+                </div>
+                <div class="card-content">
+                    <h3>Momento 1</h3>
+                    <p>Un instante bonito que guardamos con mucho cariño.</p>
+                </div>
+            </article>
+
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m6.jpeg" data-note="Momento 2: Celebrando tu vida y tu sonrisa 🎂" alt="Recuerdo 2">
+                </div>
+                <div class="card-content">
+                    <h3>Momento 2</h3>
+                    <p>La cumpleañera brillando con toda su alegría.</p>
+                </div>
+            </article>
+
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m7.jpeg" data-note="Momento 3: Cada instante a tu lado es un regalo ✨" alt="Recuerdo 3">
+                </div>
+                <div class="card-content">
+                    <h3>Momento 3</h3>
+                    <p>Celebrando tus días especiales y cada detalle.</p>
+                </div>
+            </article>
+        </div>
+
+        <a href="#carta" class="scroll-hint" style="margin-top: 45px;">Abrir tu carta de Navidad y Cumpleaños 🎁 ↓</a>
+    </section>
+
+    <!-- 3. SECCIÓN CARTA ESTILO NAVIDAD Y CUMPLEAÑOS + LLUVIA DE REGALITOS -->
+    <section id="carta" class="letter-section">
+        <div id="giftRain" class="gift-rain" aria-hidden="true"></div>
+
+        <h2 class="festive-section-title">🎄 Carta de Navidad y Cumpleaños 🎂</h2>
+        <p class="festive-instruction">Toca el sello del regalo para abrir o cerrar la carta</p>
+
+        <div class="envelope-stage">
+            <div class="festive-envelope" id="festiveEnvelope">
+                <div class="envelope-flap"></div>
+
+                <div class="gift-seal" aria-hidden="true">🎁</div>
+
+                <div class="festive-letter-paper">
+                    <div class="letter-header">
+                        <span class="letter-icons">🎄🎁🎂</span>
+                        <span class="letter-date">Para: Mariela ✨</span>
+                    </div>
+
+                    <div class="letter-body">
+                        <p class="salutation">¡Feliz Navidad y Feliz Cumpleaños, Mariela!</p>
+                        <p>
+                            Hoy celebra la vida, Mariela querida,
+en esta fecha llena de luz y de alegría,
+recordando el camino que juntas empezamos
+y lo mucho que vale lo que hoy compartimos.
+
+Confieso que aquel día en que nos conocimos,
+sin saber bien por qué ni lo que construiríamos,
+pensé que eras creída, distante o reservada,
+sin imaginar cuánto cambiaría mi mirada.
+
+Bastó conocerte, verte y conversar,
+para darme cuenta de que iba a cambiar
+aquella primera y equivocada impresión,
+porque mostraste el tamaño de tu corazón.
+                        </p>
+                        <p>
+                            Resultaste ser de las chavas más buena onda,
+de risa sincera y alma tan linda y honda;
+me caíste súper bien desde el primer momento,
+y la amistad nació sin fingimiento.
+
+Fuimos muy buenas amigas desde aquel entonces,
+compartiendo charlas, risas y sinfín de voces,
+descubriendo que eres una persona muy linda,
+de esas que hacen bien y dejan huella en la vida.
+
+Hoy en tu cumpleaños te deseo lo mejor,
+que cada nuevo año te llene de amor,
+de sueños cumplidos y de días bonitos,
+y que sigamos sumando momentos benditos.
+
+¡Feliz cumpleaños, Mariela, qué alegría celebrarte,
+y qué suerte la mía de haber podido encontrarte!
+                        <p class="signature">Con todo  cariño,<br><strong> genesis elienai🎁</strong></p>
+                    </div>
+                </div>
+
+                <div class="envelope-body">
+                    <span class="envelope-label">Para Mariela 🎄🎂</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="surprise-box">
+            <button id="surpriseBtn" class="surprise-btn" type="button">🎁 Abrir Regalo Sorpresa</button>
+            <p id="surpriseMessage" class="surprise-message">Toca el botón para descubrir tu deseo o regalo ✨</p>
+        </div>
+
+        <a href="#contador" class="scroll-hint" style="margin-top: 35px;">Nuestro tiempo juntos ⏳ ↓</a>
+    </section>
+
+    <!-- 4. SECCIÓN CONTADOR DE TIEMPO JUNTOS -->
+    <section id="contador" class="counter-section">
+        <h2 class="section-title">Nuestro Tiempo Juntos ✨</h2>
+        <p class="counter-subtitle">Desde el <strong>01 de septiembre de 2023</strong> cada segundo es un regalo contigo</p>
+
+        <div class="counter-grid">
+            <div class="counter-box">
+                <span id="countYears" class="counter-number">0</span>
+                <span class="counter-label">Años</span>
+            </div>
+            <div class="counter-box">
+                <span id="countMonths" class="counter-number">0</span>
+                <span class="counter-label">Meses</span>
+            </div>
+            <div class="counter-box">
+                <span id="countDays" class="counter-number">0</span>
+                <span class="counter-label">Días</span>
+            </div>
+            <div class="counter-box">
+                <span id="countHours" class="counter-number">00</span>
+                <span class="counter-label">Horas</span>
+            </div>
+            <div class="counter-box">
+                <span id="countMinutes" class="counter-number">00</span>
+                <span class="counter-label">Minutos</span>
+            </div>
+            <div class="counter-box">
+                <span id="countSeconds" class="counter-number">00</span>
+                <span class="counter-label">Segundos</span>
+            </div>
+        </div>
+
+        <p id="totalDaysText" class="total-days-note"></p>
+
+        <a href="#historia" class="scroll-hint" style="margin-top: 45px;">Nuestra historia 🎄 ↓</a>
+    </section>
+
+    <!-- 5. SECCIÓN LÍNEA DEL TIEMPO -->
+    <section id="historia" class="timeline-section">
+        <h2 class="section-title">Nuestra Línea del Tiempo</h2>
+        <p class="timeline-subtitle">Capítulos que nos trajeron hasta esta Navidad y tu cumpleaños</p>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot">🎁</div>
+                <div class="timeline-card">
+                    <span class="timeline-date">01 / 09 / 2023</span>
+                    <h3>El Comienzo</h3>
+                    <p>la primera vez que nos conocimos fue en popes family y luego hablamos para el cumpleaños de mi mama  nos llevamos muy bien y desde ese momento hemos sido amigas </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot">✨</div>
+                <div class="timeline-card">
+                    <span class="timeline-date">Nuestras Salidas</span>
+                    <h3>Risas y Recuerdos</h3>
+                    <p>la primera que tuvimos que fuimos a mega mall y fuimos a miniso y ese dia andamos solo 500lps  y queriamos un lotso de miniso y  no nos alcanzo y usted mariela dijo  "genesis invite cualquier amigo suyo" y como yo ni amigos tengo </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot">🎄</div>
+                <div class="timeline-card">
+                    <span class="timeline-date">Diciembre</span>
+                    <h3>Navidad &amp; Tu Cumpleaños</h3>
+                    <p>estamos celebrando y dandote este pequeño detalle y deseandote feliz cumpleaños</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot">🎂</div>
+                <div class="timeline-card">
+                    <span class="timeline-date">Hoy y Siempre</span>
+                    <h3>Lo Que Nos Falta Por Vivir</h3>
+                    <p>nos faltan vivir muchas aventuras y muchos chismes de las porquerias de hombres que tocan ala pobre mariela y sobre todo burlarnos de arturo</p>
+                </div>
+            </div>
+        </div>
+
+        <a href="#collage" class="scroll-hint" style="margin-top: 35px;">Ver nuestro collage 📸 ↓</a>
+    </section>
+
+    <!-- 6. SECCIÓN COLLAGE ANIMADO DESDE UN REGALITO -->
+    <section id="collage" class="collage-section">
+        <h2 class="section-title">Nuestro Collage mariela 🎄</h2>
+        <p class="collage-subtitle">Toca el regalito para abrir el collage y ver salir todas las fotos</p>
+
+        <div class="collage-actions">
+            <button id="toggleCollageGiftBtn" class="surprise-btn" type="button">🎁 Abrir Regalito de Fotos</button>
+        </div>
+
+        <div class="collage-board" id="collageBoard">
+            <div class="collage-snow" id="collageSnow" aria-hidden="true"></div>
+
+            <div class="string-lights string-1"></div>
+            <div class="string-lights string-2"></div>
+            <div class="string-lights string-3"></div>
+
+            <span class="deco-ornament h-left">🎁</span>
+            <span class="deco-ornament h-right">🎄</span>
+            <span class="deco-ornament tree-badge">✨</span>
+
+            <div class="collage-gift-trigger" id="collageGiftTrigger" role="button" tabindex="0" aria-label="Abrir o cerrar regalito de fotos">
+                <div class="collage-gift-lid">🎀</div>
+                <div class="collage-gift-box">
+                    <span class="collage-gift-icon">🎁</span>
+                    <span class="collage-gift-label">Toca para abrir fotos</span>
+                </div>
+            </div>
+
+            <figure class="polaroid-photo p1">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m1.jpeg" data-note="🎄 Foto 1: Un recuerdo muy especial contigo" alt="Foto cumple m1">
+                <figcaption class="polaroid-caption">🎄 Foto 1</figcaption>
+            </figure>
+
+            <figure class="polaroid-photo p2">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m2.jpeg" data-note="✨ Foto 2: Nuestras salidas y risas" alt="Foto cumple m2">
+                <figcaption class="polaroid-caption">✨ Foto 2</figcaption>
+            </figure>
+
+            <figure class="polaroid-photo p3">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m3.jpeg" data-note="💛 Foto 3: Con mi niña preciosa" alt="Foto cumple m3">
+                <figcaption class="polaroid-caption">💛 Foto 3</figcaption>
+            </figure>
+
+            <figure class="polaroid-photo p4">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m4.jpeg" data-note="🎀 Foto 4: Momentos que se quedan en el corazón" alt="Foto cumple m4">
+                <figcaption class="polaroid-caption">🎀 Foto 4</figcaption>
+            </figure>
+
+            <figure class="polaroid-photo p5">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m5.jpeg" data-note="🌟 Foto 5: Dulces recuerdos y diversión" alt="Foto cumple m5">
+                <figcaption class="polaroid-caption">🌟 Foto 5</figcaption>
+            </figure>
+
+            <figure class="polaroid-photo p6">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m6.jpeg" data-note="🌻 Foto 6: La cumpleañera más guapa" alt="Foto cumple m6">
+                <figcaption class="polaroid-caption">🌻 Foto 6</figcaption>
+            </figure>
+
+            <figure class="polaroid-photo p7">
+                <span class="metal-clip"></span>
+                <img src="fto cumple m7.jpeg" data-note="👑 Foto 7: La más bella celebrando su día" alt="Foto cumple m7">
+                <figcaption class="polaroid-caption">👑 Foto 7</figcaption>
+            </figure>
+        </div>
+
+        <a href="#cupones" class="scroll-hint" style="margin-top: 40px;">Ver tus cupones de regalo 🎟️ ↓</a>
+    </section>
+
+    <!-- 7. CUPONERA DE REGALOS -->
+    <section id="cupones" class="coupons-section">
+        <h2 class="section-title">🎟️ Tus Cupones de Regalo 🎁</h2>
+        <p class="coupons-subtitle">Toca cada cupón para marcarlo como canjeado cuando quieras usarlo</p>
+
+        <div class="coupons-grid">
+            <div class="coupon-card" data-coupon-id="cita-especial">
+                <span class="coupon-icon">🍽️</span>
+                <h3>ida ala coca </h3>
+                <p>Válido por una tarde de despejarnos y chismear </p>
+                <span class="coupon-status">Disponible • Toca para canjear</span>
+            </div>
+
+            <div class="coupon-card" data-coupon-id="tarde-peliculas">
+                <span class="coupon-icon">🎬</span>
+                <h3>noche de despechadas</h3>
+                <p>otra ida a  sala de despecho sin que se nos baje la presion.</p>
+                <span class="coupon-status">Disponible • Toca para canjear</span>
+            </div>
+
+            <div class="coupon-card" data-coupon-id="regalo-sorpresa">
+                <span class="coupon-icon">🎁</span>
+                <h3>Regalo Sorpresa</h3>
+                <p>Un detalle elegido especialmente para ti por Navidad y tu cumpleaños.</p>
+                <span class="coupon-status">Disponible • Toca para canjear</span>
+            </div>
+
+            <div class="coupon-card" data-coupon-id="deseo-libre">
+                <span class="coupon-icon">🌟</span>
+                <h3>Deseo Libre</h3>
+                <p>Cualquier plan, o salida o juego que tengas en mente</p>
+                <span class="coupon-status">Disponible • Toca para canjear</span>
+            </div>
+        </div>
+
+        <a href="#extras" class="scroll-hint" style="margin-top: 45px;">Jugar y pedir deseos ✨ ↓</a>
+    </section>
+
+    <!-- SECCIÓN EXTRAS: RASPA Y GANA Y FRASCO DE DESEOS -->
+    <section id="extras" class="extras-section">
+        <h2 class="section-title">✨ Sorpresas Extra Para Ti 🎁</h2>
+
+        <div class="extras-grid">
+            <div class="extra-card">
+                <h3>🎟️ Raspa y Gana</h3>
+                <p class="extra-desc">Raspa el cuadro dorado para descubrir tu premio extra:</p>
+                <div class="scratch-wrapper">
+                    <span class="scratch-prize">🎂 ¡que no vuelva nadie del pasado y siempre lleguen cosas mejores y! 🎁</span>
+                    <canvas id="scratchCanvas" width="280" height="120"></canvas>
+                </div>
+                <button id="resetScratchBtn" class="surprise-btn btn-compact" type="button">Cubrir de nuevo</button>
+            </div>
+
+            <div class="extra-card">
+                <h3>🫙 Frasco de Deseos</h3>
+                <p class="extra-desc">Escribe un deseo para este nuevo año y guárdalo aquí:</p>
+                <div class="wish-form">
+                    <input id="wishInput" type="text" maxlength="60" placeholder="Escribe tu deseo...">
+                    <button id="addWishBtn" class="surprise-btn btn-compact" type="button">Guardar</button>
+                </div>
+                <div id="wishJarList" class="wish-jar-list"></div>
+            </div>
+        </div>
+
+        <a href="#pastel" class="scroll-hint" style="margin-top: 45px;">Pide tu deseo de cumpleaños 🎂 ↓</a>
+    </section>
+
+    <!-- 8. PASTEL DE CUMPLEAÑOS INTERACTIVO CON MARCO DE CUMPLEAÑOS -->
+    <section id="pastel" class="cake-section">
+        <h2 class="section-title">🎂 Pide Un Deseo, Mariela ✨</h2>
+        <p class="cake-subtitle">Cierra los ojos, pide tu deseo de cumpleaños y sopla las velas</p>
+
+        <div class="birthday-frame">
+            <div class="birthday-frame-ribbon">🎉 ¡FELIZ CUMPLEAÑOS, MARIELA! 🎈</div>
+            <span class="bday-sparkle sp-tl" aria-hidden="true">🎈</span>
+            <span class="bday-sparkle sp-tr" aria-hidden="true">🎉</span>
+            <span class="bday-sparkle sp-bl" aria-hidden="true">✨</span>
+            <span class="bday-sparkle sp-br" aria-hidden="true">🥳</span>
+
+            <div class="cake-stage" id="cakeStage">
+                <div class="party-hat" aria-hidden="true">🎉</div>
+                <div class="candles-row">
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                    <div class="candle"><span class="flame"></span></div>
+                </div>
+                <div class="cake-top"></div>
+                <div class="cake-bottom"></div>
+                <div class="cake-plate"></div>
+            </div>
+        </div>
+
+        <div class="cake-buttons">
+            <button id="blowCandlesBtn" class="surprise-btn" type="button">🕯️ Soplar las Velas</button>
+            <button id="micBlowBtn" class="surprise-btn" type="button">🎤 Soplar con Micrófono</button>
+        </div>
+
+        <div id="celebrationBanner" class="celebration-banner" aria-live="polite">
+            🎉 ¡MODO CELEBRACIÓN ACTIVADO! ¡Feliz Cumpleaños y Feliz Navidad, Mariela! 🎂🎄✨
+        </div>
+        <p id="wishMessage" class="wish-message">Las velitas están encendidas esperando tu deseo...</p>
+
+        <a href="#razones" class="scroll-hint" style="margin-top: 40px;">Ver galería de razones 💛 ↓</a>
+    </section>
+
+    <!-- SECCIÓN: GALERÍA DE RAZONES CON TRANSICIÓN SUAVE -->
+    <section id="razones" class="reasons-section">
+        <h2 class="section-title">💛 Galería de Razones 🎄</h2>
+        <p class="reasons-subtitle">Algunas razones por las que celebrar contigo es tan especial</p>
+
+        <div class="reason-showcase" id="reasonShowcase">
+            <div class="reason-content is-visible" id="reasonContent">
+                <div class="reason-badge" id="reasonCounter">Razón 1 de 5</div>
+                <div class="reason-emoji" id="reasonEmoji">🎄</div>
+                <h3 class="reason-heading" id="reasonHeading">Tu alegría iluminando todo</h3>
+                <p class="reason-text" id="reasonText">
+                    Haces que cualquier día normal se sienta más cálido, divertido y lleno de luz.
+                </p>
+            </div>
+            <div class="reason-controls">
+                <button id="prevReasonBtn" class="surprise-btn" type="button">← Anterior</button>
+                <button id="nextReasonBtn" class="surprise-btn" type="button">Siguiente →</button>
+            </div>
+        </div>
+
+        <a href="#cierre" class="scroll-hint" style="margin-top: 40px;">Ir al cierre navideño 🎁 ↓</a>
+    </section>
+
+    <!-- 9. GALERÍA EXTRA Y CIERRE NAVIDEÑO -->
+    <section id="cierre" class="finale-section">
+        <h2 class="section-title">🎄 Más Recuerdos Juntos 🎁</h2>
+        <p class="finale-subtitle">Celebrando cada instante especial contigo</p>
+
+        <div class="cards-grid">
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m8.jpeg" data-note="🎄 Deseo Navideño: Caminando hacia nuevos momentos especiales" alt="Deseo Navideño">
+                </div>
+                <div class="card-content">
+                    <h3>Deseo Navideño</h3>
+                    <p>Que esta Navidad esté llena de paz, luz y momentos felices a tu lado.</p>
+                </div>
+            </article>
+
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m11.jpeg" data-note="🎂 Feliz Cumpleaños: Brillo natural en cada instante" alt="Feliz Cumpleaños">
+                </div>
+                <div class="card-content">
+                    <h3>Feliz Cumpleaños</h3>
+                    <p>Que este nuevo año de vida te traiga todo lo bonito que mereces.</p>
+                </div>
+            </article>
+
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m12.jpeg" data-note="❤️ Siempre Contigo: Celebrando cada momento juntos" alt="Siempre Contigo">
+                </div>
+                <div class="card-content">
+                    <h3>Siempre Contigo</h3>
+                    <p>Gracias por ser parte tan especial de estos recuerdos.</p>
+                </div>
+            </article>
+
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m9.jpeg" data-note="✨ Detalles Que Enamoran: Cada gesto tuyo suma magia" alt="Detalles Que Enamoran">
+                </div>
+                <div class="card-content">
+                    <h3>Detalles Que Enamoran</h3>
+                    <p>Cada pose y cada instante guarda un pedacito de alegría.</p>
+                </div>
+            </article>
+
+            <article class="memory-card">
+                <div class="image-wrapper">
+                    <img src="fto cumple m10.jpeg" data-note="🌟 Recuerdos de Paseo: Momentos que quedan guardados" alt="Recuerdos de Paseo">
+                </div>
+                <div class="card-content">
+                    <h3>Recuerdos de Paseo</h3>
+                    <p>Instantes sencillos que se vuelven inolvidables.</p>
+                </div>
+            </article>
+        </div>
+
+        <div class="finale-banner">
+            <h3>🎅 ¡Feliz Navidad y Feliz Cumpleaños, Mariela! 🎂</h3>
+            <p>
+                Esta página fue hecha especialmente para ti para celebrar tu cumpleaños y esta Navidad. Gracias por iluminar estos días como las luces de diciembre.
+                y con todo cariño elienai y arturo 
+            </p>
+            <a href="#inicio" class="back-top-btn">Volver al regalo ↑</a>
+        </div>
+    </section>
+
+    <!-- MODAL PARA VER FOTOS EN GRANDE -->
+    <div id="polaroidModal" class="polaroid-modal" aria-hidden="true">
+        <div class="polaroid-modal-card">
+            <button id="closePolaroidModal" class="close-modal-btn" type="button" aria-label="Cerrar">✕</button>
+            <img id="modalPolaroidImg" src="" alt="Foto ampliada">
+            <p id="modalPolaroidNote"></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
